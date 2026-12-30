@@ -1,0 +1,7 @@
+{
+  "case_id": "LAB-002",
+  "event_type": "identity_anomaly",
+  "severity": "medium",
+  "signal_count": 2,
+  "note": "Fictional inconsistent sign-in context; analyst review needed."
+}

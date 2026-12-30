@@ -1,0 +1,6 @@
+{
+  "failure_count": 5,
+  "failure_window_minutes": 10,
+  "spray_accounts": 5,
+  "spray_window_minutes": 5
+}

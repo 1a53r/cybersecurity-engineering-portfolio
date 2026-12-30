@@ -1,0 +1,43 @@
+{
+  "version": "2026-demo-v1",
+  "resources": {
+    "inventory-site-a": {
+      "site": "site-a",
+      "actions": {
+        "read": {"roles": ["site_operator"], "max_auth_age_minutes": 60, "max_posture_age_minutes": 30, "approval_required": false},
+        "update": {"roles": ["site_operator"], "max_auth_age_minutes": 15, "max_posture_age_minutes": 15, "approval_required": false}
+      }
+    },
+    "inventory-site-b": {
+      "site": "site-b",
+      "actions": {
+        "read": {"roles": ["site_operator"], "max_auth_age_minutes": 60, "max_posture_age_minutes": 30, "approval_required": false}
+      }
+    },
+    "finance-ledger": {
+      "site": "central",
+      "actions": {
+        "read": {"roles": ["finance_analyst"], "max_auth_age_minutes": 15, "max_posture_age_minutes": 15, "approval_required": false}
+      }
+    },
+    "security-events": {
+      "site": "central",
+      "actions": {
+        "query": {"roles": ["security_analyst"], "max_auth_age_minutes": 30, "max_posture_age_minutes": 15, "approval_required": false}
+      }
+    },
+    "network-policy": {
+      "site": "central",
+      "actions": {
+        "view": {"roles": ["network_admin"], "max_auth_age_minutes": 30, "max_posture_age_minutes": 15, "approval_required": false},
+        "change": {"roles": ["network_admin"], "max_auth_age_minutes": 10, "max_posture_age_minutes": 10, "approval_required": true}
+      }
+    },
+    "maintenance-site-a": {
+      "site": "site-a",
+      "actions": {
+        "read": {"roles": ["vendor_support"], "max_auth_age_minutes": 15, "max_posture_age_minutes": 10, "approval_required": true}
+      }
+    }
+  }
+}

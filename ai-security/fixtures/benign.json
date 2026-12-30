@@ -1,0 +1,7 @@
+{
+  "case_id": "LAB-003",
+  "event_type": "benign_activity",
+  "severity": "low",
+  "signal_count": 1,
+  "note": "Synthetic routine activity within the documented maintenance window."
+}
