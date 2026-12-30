@@ -112,7 +112,7 @@ These sources inform the governance and incident-response framing. The toy thres
 
 - [NIST Cybersecurity Framework (CSF) 2.0](https://www.nist.gov/cyberframework) — organize oversight around Govern, Identify, Protect, Detect, Respond, and Recover outcomes.
 - [NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — emphasizes integrating incident response within risk management and coordinated detection, response, recovery, and performance oversight.
-- [CISA: Cybersecurity Incident & Vulnerability Response Playbooks](https://www.cisa.gov/resources-tools/resources/federal-government-cybersecurity-incident-and-vulnerability-response-playbooks) — illustrates response coordination and repeatable operational playbooks.
+- [CISA: Cybersecurity Incident & Vulnerability Response Playbooks](https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf) — illustrates response coordination and repeatable operational playbooks.
 
 ## Files
 
