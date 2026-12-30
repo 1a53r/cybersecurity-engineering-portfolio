@@ -4,7 +4,7 @@
 
 Three small, reproducible labs demonstrate the overlap between hands-on security engineering, security operations leadership, and governance. Each lab combines an implementation with decisions a security leader would need to explain: what the control protects, when it fails, what evidence is collected, and how to improve it without creating unnecessary operational burden.
 
-> **Scope:** This is an AI-assisted, illustrative portfolio. All organizations, events, identities, endpoints, and outputs are fictional or synthetic. It is not an employer case study, a production deployment, or a claim of independently measured business outcomes. The examples are defensive and run locally; they do not connect to security platforms or execute real enforcement actions.
+> **Scope:** The three runnable labs are AI-assisted and use fictional or synthetic data. They do not connect to security platforms, execute real enforcement actions, or claim production results. The local AI orchestration case study is a separate, sanitized account of a personal lab; no employer information or private configuration is included.
 
 ## Explore the labs
 
@@ -13,6 +13,10 @@ Three small, reproducible labs demonstrate the overlap between hands-on security
 | Detection Engineering | Detection-as-code, synthetic telemetry, alert quality, analyst triage and regression tests | [Open lab](detection-engineering/README.md) |
 | Zero Trust | Architecture and access-policy decisions, least privilege, device and identity signals, staged rollout | [Open lab](zero-trust/README.md) |
 | AI Security | Constrained SOC triage, a simulated model, structured validation, human approval, audit evidence | [Open lab](ai-security/README.md) |
+
+## Personal AI project
+
+[Local AI Orchestration & Security](local-ai-orchestration/README.md) documents a personal project involving local model hosting, workflow routing, host hardening, monitoring, and supervised collaboration between AI assistants. It includes lessons from diagnostic testing and explains which controls were verified and which remained open.
 
 ## Run locally
 
