@@ -51,6 +51,12 @@ The runner launches each lab in its own directory and runs its tests. Use `pytho
 - **Access and OT security:** base decisions on identity, posture and resource sensitivity; respect operational safety, availability and change approval when reviewing industrial boundaries.
 - **AI safety:** keep model output advisory; enforce validation and authorization outside the model; require human approval and preserve audit evidence.
 
+### Faith and stewardship
+
+My faith in Yahuah and the teachings of Yahusha shape how I approach technology and leadership. I see protecting entrusted resources, telling the truth about results, exercising sound judgment, and serving others as responsibilities of stewardship (Luke 16:10; Proverbs 11:3; Colossians 3:23).
+
+In practice, that means building with least privilege, respecting privacy, verifying before claiming success, and keeping people accountable for consequential decisions. These are personal convictions; the technical work is intended to be useful to everyone.
+
 These small demonstrations do not replace enterprise integrations, operational testing, change management, threat modeling, or business validation.
 
 ## References
