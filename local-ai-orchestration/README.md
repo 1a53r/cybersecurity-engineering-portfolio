@@ -86,6 +86,10 @@ These are historical observations and reported project outcomes, not an independ
 
 **Takeaway:** An effective AI operations architecture is not merely a collection of models. It needs deterministic control, bounded permissions, safe data handling, observable failure modes, reliable human approvals and a recovery strategy.
 
+## Reusable workflows
+
+The [AI Engineering Prompt Library](../ai-security/prompt-library.md) translates general patterns from this retrospective into newly written public examples for scoped task intake, architecture decisions, local/cloud routing and evidence-based verification. No private operational prompts or internal configuration are reproduced.
+
 ## Further reading
 
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
