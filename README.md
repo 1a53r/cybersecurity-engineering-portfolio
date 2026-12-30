@@ -12,27 +12,39 @@ A collection of practical, offline labs exploring the overlap between hands-on s
 
 [![Synthetic SOC and MSSP performance snapshot](soc-mssp-dashboard/dashboard-preview.svg)](soc-mssp-dashboard/README.md)
 
-## Explore the labs
+## Explore the cybersecurity labs
+
+### Security operations & detection
 
 | Lab | What it demonstrates | Review |
 | --- | --- | --- |
 | SOC & MSSP Performance Dashboard | Executive reporting, service-level performance, response times, coverage, overdue cases and accountability | [Open dashboard lab](soc-mssp-dashboard/README.md) |
 | Detection Engineering | Detection-as-code, synthetic telemetry, alert quality, analyst triage and regression tests | [Open lab](detection-engineering/README.md) |
+| Cloud-Native Mini SIEM | SQL correlation, normalized synthetic logs, replay-safe ingestion and deployment safeguards | [Open lab](cloud-native-mini-siem/README.md) |
 | Digital Forensics & Incident Response | Evidence integrity, UTC timeline reconstruction, endpoint investigation and decision gates | [Open lab](dfir-endpoint-investigation/README.md) |
+
+### Architecture, governance & assurance
+
+| Lab | What it demonstrates | Review |
+| --- | --- | --- |
 | Zero Trust | Access-policy decisions, least privilege, device and identity signals, staged rollout | [Open lab](zero-trust/README.md) |
 | OT/ICS Security Architecture | Zones and conduits, inventory gaps, passive policy review, safety and availability | [Open lab](ot-ics-architecture/README.md) |
-| AI Security | Constrained SOC triage, a simulated model, structured validation, human approval and audit evidence | [Open lab](ai-security/README.md) |
-| Cloud-Native Mini SIEM | SQL correlation, normalized synthetic logs, replay-safe ingestion and deployment safeguards | [Open lab](cloud-native-mini-siem/README.md) |
 | DMARC Analysis & Automation | Aggregate XML reports, SPF/DKIM alignment, deduplication and review-ready CSV reporting | [Open lab](dmarc-analysis/README.md) |
 | SaaS Security & Vendor Risk | Least-privilege scope review, approval evidence, vendor exit controls and prioritization | [Open lab](saas-vendor-risk-toolkit/README.md) |
+
+### AI security
+
+| Lab | What it demonstrates | Review |
+| --- | --- | --- |
+| AI Security | Constrained SOC triage, a simulated model, structured validation, human approval and audit evidence | [Open lab](ai-security/README.md) |
 
 ## Related project: AI Agent Security Assessment
 
 [AI Agent Security Assessment Lab](https://github.com/1a53r/ai-agent-security-assessment) is a separate offline, synthetic project comparing deliberately permissive and least-privilege mock agents across 15 scripted security test scenarios. The examples evaluate control enforcement, not real model behavior or production security.
 
-## Personal AI project
+## Related infrastructure & AI engineering case study
 
-[Local AI Orchestration & Security](local-ai-orchestration/README.md) documents a personal project involving local model hosting, workflow routing, host hardening, monitoring, and supervised collaboration between AI assistants. It includes lessons from diagnostic testing and explains which controls were verified and which remained open.
+[Local AI Infrastructure & Orchestration](local-ai-orchestration/README.md) is a separate personal infrastructure build-out focused on local inference, workflow routing, host hardening, operational monitoring, and supervised multi-agent collaboration. Security hardening is a supporting discipline rather than the sole objective. This case study is distinct from the nine runnable cybersecurity labs.
 
 ## Run locally
 
