@@ -1,5 +1,7 @@
 # Cybersecurity Engineering Portfolio
 
+[![Portfolio tests](https://github.com/1a53r/cybersecurity-engineering-portfolio/actions/workflows/portfolio-tests.yml/badge.svg?branch=main)](https://github.com/1a53r/cybersecurity-engineering-portfolio/actions/workflows/portfolio-tests.yml)
+
 **Security operations leadership · Detection and response · Zero Trust · AI security · OT/ICS**
 
 A collection of practical, offline labs exploring the overlap between hands-on security engineering and running a security program. Each lab includes a reproducible example, implementation decisions, and limitations to consider before applying anything in production.
