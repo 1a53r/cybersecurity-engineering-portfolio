@@ -37,6 +37,10 @@ flowchart LR
 
 **Important:** the demonstration's role table is a local simulation, not authentication. Anyone running it can supply a fictional approver ID. The SHA-256 chain is unsigned and is not durable or tamper-proof against someone able to replace the entire ledger.
 
+## Reusable AI engineering prompts
+
+The [AI Engineering Prompt Library](prompt-library.md) includes practical templates for synthetic SOC triage, scoped delegation, agent control review and independent verification. These templates complement this offline lab; the lab does not execute prompts against a real model. Prompt wording never replaces external policy enforcement.
+
 ## Run locally
 
 Requires Python 3.10+; no packages or credentials needed. From this module directory:
