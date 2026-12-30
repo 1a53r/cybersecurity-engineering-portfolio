@@ -8,6 +8,10 @@ A collection of practical, offline labs exploring the overlap between hands-on s
 
 > **Scope:** These nine runnable labs are AI-assisted demonstrations using synthetic data. They do not connect to real security platforms, execute enforcement actions, or claim production outcomes. The local AI orchestration case study is a separate, sanitized account of a personal lab. No employer information or private configuration is included.
 
+## Private-to-public migration
+
+My engineering work started in private repositories and personal lab environments before being curated for public review. This portfolio is a sanitized public collection: selected documentation and design patterns were migrated, and runnable examples were independently (re)created with synthetic fixtures where directly publishing private material was not appropriate. Public release dates mark publication, not necessarily when the underlying work began. The private repositories, original operational configuration, logs, secrets, credentials and employer material remain outside this public collection.
+
 ## SOC & MSSP dashboard preview
 
 [![Synthetic SOC and MSSP performance snapshot](soc-mssp-dashboard/dashboard-preview.svg)](soc-mssp-dashboard/README.md)
@@ -37,6 +41,8 @@ A collection of practical, offline labs exploring the overlap between hands-on s
 | Lab | What it demonstrates | Review |
 | --- | --- | --- |
 | AI Security | Constrained SOC triage, a simulated model, structured validation, human approval and audit evidence | [Open lab](ai-security/README.md) |
+
+**[AI Engineering Prompt Library](ai-security/prompt-library.md)** — eight reusable, model-agnostic templates covering scoped delegation, architecture review, SOC triage, detection quality, agent authorization, executive risk reporting, local/cloud routing and verification. Includes input boundaries, review criteria and a lightweight evaluation rubric; templates are newly written public examples, not private operational prompts.
 
 ## Related project: AI Agent Security Assessment
 
