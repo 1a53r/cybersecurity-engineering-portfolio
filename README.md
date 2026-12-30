@@ -1,5 +1,7 @@
 # Cybersecurity Engineering Portfolio
 
+**Author:** Louis Maldonado · [ORCID iD: 0009-0004-7708-6356](https://orcid.org/0009-0004-7708-6356)
+
 [![Portfolio tests](https://github.com/1a53r/cybersecurity-engineering-portfolio/actions/workflows/portfolio-tests.yml/badge.svg?branch=main)](https://github.com/1a53r/cybersecurity-engineering-portfolio/actions/workflows/portfolio-tests.yml)
 
 **Security operations leadership · Detection and response · Zero Trust · AI security · OT/ICS**
