@@ -1,0 +1,262 @@
+{
+  "scenario": "Fictional SaaS portfolio \u2014 synthetic records",
+  "as_of": "2026-01-31",
+  "scope_catalog": [
+    {
+      "id": "ledger.read",
+      "capability": "read",
+      "description": "Fictional record retrieval"
+    },
+    {
+      "id": "ledger.write",
+      "capability": "write",
+      "description": "Fictional record modification"
+    },
+    {
+      "id": "ledger.admin",
+      "capability": "admin",
+      "description": "Fictional integration administration"
+    },
+    {
+      "id": "session.refresh",
+      "capability": "persistent",
+      "description": "Fictional extended session access"
+    },
+    {
+      "id": "summary.read",
+      "capability": "read",
+      "description": "Fictional summary retrieval"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "V-01",
+      "owner_role": "Application owner",
+      "maximum_data_class": "internal",
+      "lifecycle": "active",
+      "offboarding_started_on": null,
+      "closure_claimed_on": null
+    },
+    {
+      "id": "V-02",
+      "owner_role": "Application owner",
+      "maximum_data_class": "confidential",
+      "lifecycle": "active",
+      "offboarding_started_on": null,
+      "closure_claimed_on": null
+    },
+    {
+      "id": "V-03",
+      "owner_role": "Application owner",
+      "maximum_data_class": "internal",
+      "lifecycle": "active",
+      "offboarding_started_on": null,
+      "closure_claimed_on": null
+    },
+    {
+      "id": "V-04",
+      "owner_role": "Application owner",
+      "maximum_data_class": "internal",
+      "lifecycle": "offboarded",
+      "offboarding_started_on": "2026-01-10",
+      "closure_claimed_on": "2026-01-15"
+    },
+    {
+      "id": "V-05",
+      "owner_role": "Application owner",
+      "maximum_data_class": "internal",
+      "lifecycle": "offboarded",
+      "offboarding_started_on": "2026-01-10",
+      "closure_claimed_on": "2026-01-15"
+    }
+  ],
+  "integrations": [
+    {
+      "id": "I-01",
+      "vendor_id": "V-01",
+      "state": "enabled",
+      "purpose": "Read synthetic summaries",
+      "data_class": "internal",
+      "required_scopes": [
+        "summary.read"
+      ],
+      "granted_scopes": [
+        "summary.read"
+      ]
+    },
+    {
+      "id": "I-02",
+      "vendor_id": "V-02",
+      "state": "enabled",
+      "purpose": "Retrieve synthetic records",
+      "data_class": "restricted",
+      "required_scopes": [
+        "ledger.read",
+        "summary.read"
+      ],
+      "granted_scopes": [
+        "ledger.read",
+        "ledger.admin",
+        "unregistered.scope"
+      ]
+    },
+    {
+      "id": "I-03",
+      "vendor_id": "V-03",
+      "state": "enabled",
+      "purpose": "Update synthetic records",
+      "data_class": "internal",
+      "required_scopes": [
+        "ledger.write",
+        "session.refresh",
+        "unregistered.required"
+      ],
+      "granted_scopes": [
+        "ledger.write",
+        "session.refresh"
+      ]
+    },
+    {
+      "id": "I-04",
+      "vendor_id": "V-04",
+      "state": "enabled",
+      "purpose": "Retired fictional reporting use",
+      "data_class": "internal",
+      "required_scopes": [
+        "summary.read"
+      ],
+      "granted_scopes": [
+        "summary.read"
+      ]
+    },
+    {
+      "id": "I-05",
+      "vendor_id": "V-05",
+      "state": "disabled",
+      "purpose": "Retired fictional reporting use",
+      "data_class": "internal",
+      "required_scopes": [
+        "summary.read"
+      ],
+      "granted_scopes": []
+    }
+  ],
+  "approvals": [
+    {
+      "id": "A-01",
+      "integration_id": "I-01",
+      "scope": "summary.read",
+      "decision": "approved",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-REVIEW-01",
+      "reviewed_on": "2025-11-02",
+      "expires_on": "2026-01-31",
+      "authorized_data_class": "internal"
+    },
+    {
+      "id": "A-02",
+      "integration_id": "I-02",
+      "scope": "ledger.read",
+      "decision": "approved",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-REVIEW-02",
+      "reviewed_on": "2025-12-01",
+      "expires_on": "2026-01-30",
+      "authorized_data_class": "confidential"
+    },
+    {
+      "id": "A-03",
+      "integration_id": "I-03",
+      "scope": "ledger.write",
+      "decision": "approved",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-REVIEW-03",
+      "reviewed_on": "2025-11-01",
+      "expires_on": "2026-02-28",
+      "authorized_data_class": "internal"
+    },
+    {
+      "id": "A-04",
+      "integration_id": "I-03",
+      "scope": "session.refresh",
+      "decision": "claim_only",
+      "reviewer_role": null,
+      "artifact_ref": null,
+      "reviewed_on": null,
+      "expires_on": null,
+      "authorized_data_class": null
+    }
+  ],
+  "exit_evidence": [
+    {
+      "id": "E-01",
+      "vendor_id": "V-04",
+      "check": "application_disabled",
+      "state": "claim_only",
+      "completed_on": null,
+      "reviewed_on": null,
+      "reviewer_role": null,
+      "artifact_ref": "FICTIONAL-EXIT-E-01"
+    },
+    {
+      "id": "E-02",
+      "vendor_id": "V-04",
+      "check": "access_and_refresh_revoked",
+      "state": "reviewed_record",
+      "completed_on": "2026-01-05",
+      "reviewed_on": "2026-01-06",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-EXIT-E-02"
+    },
+    {
+      "id": "E-03",
+      "vendor_id": "V-04",
+      "check": "data_disposition_reviewed",
+      "state": "reviewed_record",
+      "completed_on": "2026-01-16",
+      "reviewed_on": "2026-01-17",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-EXIT-E-03"
+    },
+    {
+      "id": "E-04",
+      "vendor_id": "V-05",
+      "check": "application_disabled",
+      "state": "reviewed_record",
+      "completed_on": "2026-01-14",
+      "reviewed_on": "2026-01-15",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-EXIT-E-04"
+    },
+    {
+      "id": "E-05",
+      "vendor_id": "V-05",
+      "check": "access_and_refresh_revoked",
+      "state": "reviewed_record",
+      "completed_on": "2026-01-14",
+      "reviewed_on": "2026-01-15",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-EXIT-E-05"
+    },
+    {
+      "id": "E-06",
+      "vendor_id": "V-05",
+      "check": "credential_retirement",
+      "state": "reviewed_record",
+      "completed_on": "2026-01-14",
+      "reviewed_on": "2026-01-15",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-EXIT-E-06"
+    },
+    {
+      "id": "E-07",
+      "vendor_id": "V-05",
+      "check": "data_disposition_reviewed",
+      "state": "reviewed_record",
+      "completed_on": "2026-01-14",
+      "reviewed_on": "2026-01-15",
+      "reviewer_role": "Risk reviewer",
+      "artifact_ref": "FICTIONAL-EXIT-E-07"
+    }
+  ]
+}

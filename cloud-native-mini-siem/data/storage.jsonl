@@ -1,0 +1,5 @@
+{"event_id":"S01","time":"2026-09-12T14:02:00Z","tenant":"demo-tenant-alpha","accessor":"demo-reader","verb":"read","container":"demo-container-one","source_ip":"192.0.2.17","outcome":"success"}
+{"event_id":"S02","time":"2026-09-12T14:04:00Z","tenant":"demo-tenant-alpha","accessor":"anonymous","verb":"read","container":"demo-container-one","source_ip":"192.0.2.17","outcome":"denied"}
+{"event_id":"S03","time":"2026-09-12T14:05:00Z","tenant":"demo-tenant-alpha","accessor":"anonymous","verb":"read","container":"demo-container-one","source_ip":"192.0.2.17","outcome":"success"}
+{"event_id":"S04","time":"2026-09-12T14:06:00Z","tenant":"demo-tenant-alpha","accessor":"anonymous","verb":"read","container":"demo-container-two","source_ip":"192.0.2.17","outcome":"success"}
+{"event_id":"S05","time":"2026-09-12T14:03:00Z","tenant":"demo-tenant-beta","accessor":"anonymous","verb":"read","container":"demo-container-one","source_ip":"192.0.2.17","outcome":"success"}

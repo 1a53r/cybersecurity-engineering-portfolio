@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the six portfolio labs and their unittest suites locally."""
+"""Run the nine portfolio labs and their unittest suites locally."""
 from __future__ import annotations
 
 import argparse
@@ -10,6 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 # Separate processes prevent identically named test modules from sharing state.
 LABS = [
+    ("cloud-native-mini-siem", ["mini_siem.py"], ["-m", "unittest", "discover", "-v"]),
+    ("dmarc-analysis", ["dmarc_cli.py", "--known-source", "192.0.2.10", "samples/aggregate.xml"], ["-m", "unittest", "discover", "-s", "tests", "-v"]),
+    ("saas-vendor-risk-toolkit", ["toolkit.py"], ["-m", "unittest", "discover", "-v"]),
     ("soc-mssp-dashboard", ["dashboard.py"], ["-m", "unittest", "discover", "-v"]),
     ("dfir-endpoint-investigation", ["timeline.py"], ["-m", "unittest", "discover", "-v"]),
     ("ot-ics-architecture", ["audit.py"], ["-m", "unittest", "discover", "-v"]),

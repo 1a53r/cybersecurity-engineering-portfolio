@@ -1,0 +1,200 @@
+{
+  "as_of": "2026-01-31",
+  "findings": [
+    {
+      "code": "APPROVAL_EXPIRED",
+      "detail": "Review status: APPROVAL_EXPIRED; evidence ID: A-02.",
+      "next_step": "Review grant and renew evidence only if access is still justified.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "scope": "ledger.read",
+      "target_id": "I-02",
+      "vendor_id": "V-02"
+    },
+    {
+      "code": "APPROVAL_MISSING",
+      "detail": "Review status: APPROVAL_MISSING; evidence ID: none.",
+      "next_step": "Obtain scope-specific review or remove access through controlled change.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "scope": "ledger.admin",
+      "target_id": "I-02",
+      "vendor_id": "V-02"
+    },
+    {
+      "code": "OVERBROAD_GRANT",
+      "detail": "Known scope exceeds declared requirements.",
+      "next_step": "Obtain impact assessment then remove unnecessary grants through approved change.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "scope": "ledger.admin",
+      "target_id": "I-02",
+      "vendor_id": "V-02"
+    },
+    {
+      "code": "UNKNOWN_GRANTED_SCOPE",
+      "detail": "Granted scope absent from catalog.",
+      "next_step": "Confirm exact provider capability and restrict it until documented; coordinate with service owner.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "scope": "unregistered.scope",
+      "target_id": "I-02",
+      "vendor_id": "V-02"
+    },
+    {
+      "code": "VENDOR_DATA_CLASS_EXCEEDED",
+      "detail": "Use is restricted; recorded vendor ceiling is confidential.",
+      "next_step": "Pause new data exchange pending data owner and risk review.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "target_id": "I-02",
+      "vendor_id": "V-02"
+    },
+    {
+      "code": "APPROVAL_NOT_DOCUMENTED",
+      "detail": "Review status: APPROVAL_NOT_DOCUMENTED; evidence ID: A-04.",
+      "next_step": "Locate reviewed approval evidence; a claim or denied request is not sufficient.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "scope": "session.refresh",
+      "target_id": "I-03",
+      "vendor_id": "V-03"
+    },
+    {
+      "code": "APPROVAL_STALE",
+      "detail": "Review status: APPROVAL_STALE; evidence ID: A-03.",
+      "next_step": "Refresh scope and data-owner review; consider grant removal if no longer required.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "scope": "ledger.write",
+      "target_id": "I-03",
+      "vendor_id": "V-03"
+    },
+    {
+      "code": "EXIT_GRANTS_REMAIN",
+      "detail": "1 granted scope(s) remain recorded.",
+      "next_step": "Reconcile and revoke access and refresh credentials via reviewed provider process; verify residual access independently.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "target_id": "I-04",
+      "vendor_id": "V-04"
+    },
+    {
+      "code": "EXIT_INTEGRATION_ENABLED",
+      "detail": "Recorded integration remains enabled during/after vendor exit.",
+      "next_step": "Verify disablement with named service owner; do not close exit record yet.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "target_id": "I-04",
+      "vendor_id": "V-04"
+    },
+    {
+      "code": "EXIT_EVIDENCE_PREDATES_START",
+      "detail": "Evidence ID: E-02.",
+      "next_step": "Collect evidence specific to this exit, not a prior control check.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "target_id": "access_and_refresh_revoked",
+      "vendor_id": "V-04"
+    },
+    {
+      "code": "EXIT_EVIDENCE_NOT_REVIEWED",
+      "detail": "Evidence ID: E-01.",
+      "next_step": "Replace the unsupported claim with reviewer-validated evidence.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "target_id": "application_disabled",
+      "vendor_id": "V-04"
+    },
+    {
+      "code": "EXIT_EVIDENCE_MISSING",
+      "detail": "Evidence ID: none.",
+      "next_step": "Collect and independently review evidence specific to the exit check.",
+      "owner_role": "Application owner",
+      "priority": "P1",
+      "target_id": "credential_retirement",
+      "vendor_id": "V-04"
+    },
+    {
+      "code": "UNKNOWN_REQUIRED_SCOPE",
+      "detail": "Declared requirement absent from catalog.",
+      "next_step": "Validate requirement and catalog mapping with application owner.",
+      "owner_role": "Application owner",
+      "priority": "P2",
+      "scope": "unregistered.required",
+      "target_id": "I-03",
+      "vendor_id": "V-03"
+    },
+    {
+      "code": "EXIT_EVIDENCE_AFTER_CLAIMED_CLOSURE",
+      "detail": "Evidence ID: E-03.",
+      "next_step": "Correct closure chronology and obtain evidence-backed approval.",
+      "owner_role": "Application owner",
+      "priority": "P2",
+      "target_id": "data_disposition_reviewed",
+      "vendor_id": "V-04"
+    },
+    {
+      "code": "DECLARED_SCOPE_NOT_GRANTED",
+      "detail": "Declared capability not present in recorded grants.",
+      "next_step": "Reconcile declared workflow needs; do not add scope without approval.",
+      "owner_role": "Application owner",
+      "priority": "P3",
+      "scope": "summary.read",
+      "target_id": "I-02",
+      "vendor_id": "V-02"
+    },
+    {
+      "code": "DECLARED_SCOPE_NOT_GRANTED",
+      "detail": "Declared capability not present in recorded grants.",
+      "next_step": "Reconcile declared workflow needs; do not add scope without approval.",
+      "owner_role": "Application owner",
+      "priority": "P3",
+      "scope": "unregistered.required",
+      "target_id": "I-03",
+      "vendor_id": "V-03"
+    }
+  ],
+  "interpretation": "Offline checks of fictional records only. Consistency is not proof of security, actual revocation, effective access, or compliance. Priority is review sequencing, not measured vulnerability severity. No changes are executed.",
+  "scenario": "Fictional SaaS portfolio \u2014 synthetic records",
+  "summary": {
+    "P1": 12,
+    "P2": 2,
+    "P3": 2,
+    "findings": 16,
+    "integrations": 5,
+    "vendors": 5
+  },
+  "vendor_status": [
+    {
+      "findings": 0,
+      "lifecycle": "active",
+      "status": "RECORDS_CONSISTENT_WITH_CHECKS",
+      "vendor_id": "V-01"
+    },
+    {
+      "findings": 6,
+      "lifecycle": "active",
+      "status": "REVIEW_REQUIRED",
+      "vendor_id": "V-02"
+    },
+    {
+      "findings": 4,
+      "lifecycle": "active",
+      "status": "REVIEW_REQUIRED",
+      "vendor_id": "V-03"
+    },
+    {
+      "findings": 6,
+      "lifecycle": "offboarded",
+      "status": "REVIEW_REQUIRED",
+      "vendor_id": "V-04"
+    },
+    {
+      "findings": 0,
+      "lifecycle": "offboarded",
+      "status": "EXIT_RECORDS_CONSISTENT_WITH_CHECKS",
+      "vendor_id": "V-05"
+    }
+  ]
+}

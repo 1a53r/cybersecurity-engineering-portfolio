@@ -1,0 +1,5 @@
+source_ip,classification,messages,dkim_auth_pass,spf_auth_pass,dkim_aligned_pass,spf_aligned_pass,dmarc_aligned_pass,dmarc_aligned_fail,dmarc_pass_percent,disposition_none,disposition_quarantine,disposition_reject
+192.0.2.10,known source; no reported alignment failures,80,80,80,80,80,80,0,100.00,80,0,0
+198.51.100.20,review: unclassified source; alignment failures,15,15,15,0,0,0,15,0.00,15,0,0
+203.0.113.30,review: unclassified source; alignment failures,5,0,0,0,0,0,5,0.00,0,0,5
+TOTAL,aggregate,100,95,95,80,80,80,20,80.00,95,0,5

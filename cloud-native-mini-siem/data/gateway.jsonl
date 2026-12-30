@@ -1,0 +1,4 @@
+{"event_id":"G01","time":"2026-09-12T15:02:00Z","tenant":"demo-tenant-alpha","principal":"demo-workload","service":"demo-service-one","source_address":"198.51.100.18","decision":"deny"}
+{"event_id":"G02","time":"2026-09-12T15:04:00Z","tenant":"demo-tenant-alpha","principal":"demo-workload","service":"demo-service-one","source_address":"198.51.100.18","decision":"allow"}
+{"event_id":"G03","time":"2026-09-12T15:05:00Z","tenant":"demo-tenant-alpha","principal":"demo-workload","service":"demo-service-two","source_address":"198.51.100.18","decision":"allow"}
+{"event_id":"G04","time":"2026-09-12T15:01:00Z","tenant":"demo-tenant-beta","principal":"demo-workload","service":"demo-service-one","source_address":"198.51.100.18","decision":"allow"}

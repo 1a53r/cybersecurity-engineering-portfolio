@@ -6,7 +6,7 @@
 
 A collection of practical, offline labs exploring the overlap between hands-on security engineering and running a security program. Each lab includes a reproducible example, implementation decisions, and limitations to consider before applying anything in production.
 
-> **Scope:** These six runnable labs are AI-assisted demonstrations using synthetic data. They do not connect to real security platforms, execute enforcement actions, or claim production outcomes. The local AI orchestration case study is a separate, sanitized account of a personal lab. No employer information or private configuration is included.
+> **Scope:** These nine runnable labs are AI-assisted demonstrations using synthetic data. They do not connect to real security platforms, execute enforcement actions, or claim production outcomes. The local AI orchestration case study is a separate, sanitized account of a personal lab. No employer information or private configuration is included.
 
 ## SOC & MSSP dashboard preview
 
@@ -22,6 +22,13 @@ A collection of practical, offline labs exploring the overlap between hands-on s
 | Zero Trust | Access-policy decisions, least privilege, device and identity signals, staged rollout | [Open lab](zero-trust/README.md) |
 | OT/ICS Security Architecture | Zones and conduits, inventory gaps, passive policy review, safety and availability | [Open lab](ot-ics-architecture/README.md) |
 | AI Security | Constrained SOC triage, a simulated model, structured validation, human approval and audit evidence | [Open lab](ai-security/README.md) |
+| Cloud-Native Mini SIEM | SQL correlation, normalized synthetic logs, replay-safe ingestion and deployment safeguards | [Open lab](cloud-native-mini-siem/README.md) |
+| DMARC Analysis & Automation | Aggregate XML reports, SPF/DKIM alignment, deduplication and review-ready CSV reporting | [Open lab](dmarc-analysis/README.md) |
+| SaaS Security & Vendor Risk | Least-privilege scope review, approval evidence, vendor exit controls and prioritization | [Open lab](saas-vendor-risk-toolkit/README.md) |
+
+## Related project: AI Agent Security Assessment
+
+[AI Agent Security Assessment Lab](https://github.com/1a53r/ai-agent-security-assessment) is a separate offline, synthetic project comparing deliberately permissive and least-privilege mock agents across 15 scripted security test scenarios. The examples evaluate control enforcement, not real model behavior or production security.
 
 ## Personal AI project
 

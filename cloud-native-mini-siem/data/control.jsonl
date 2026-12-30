@@ -1,0 +1,13 @@
+{"event_id":"C07","time":"2026-09-12T14:00:00+01:00","tenant":"demo-tenant-alpha","actor":"demo-admin-one","operation":"admin_operation","resource":"demo-control-service","value":"config_update","result":"success"}
+{"event_id":"C01","time":"2026-09-12T13:02:00Z","tenant":"demo-tenant-alpha","actor":"demo-admin-one","operation":"admin_operation","resource":"demo-control-service","value":"config_update","result":"success"}
+{"event_id":"C02","time":"2026-09-12T13:04:00Z","tenant":"demo-tenant-alpha","actor":"demo-admin-one","operation":"admin_operation","resource":"demo-control-service","value":"config_update","result":"success"}
+{"event_id":"C03","time":"2026-09-12T13:13:00Z","tenant":"demo-tenant-alpha","actor":"demo-admin-two","operation":"admin_operation","resource":"demo-control-service","value":"config_update","result":"success"}
+{"event_id":"C04","time":"2026-09-12T13:16:00Z","tenant":"demo-tenant-alpha","actor":"demo-admin-three","operation":"admin_operation","resource":"demo-control-service","value":"config_update","result":"success"}
+{"event_id":"C05","time":"2026-09-12T13:03:00Z","tenant":"demo-tenant-beta","actor":"demo-admin-one","operation":"admin_operation","resource":"demo-control-service","value":"config_update","result":"success"}
+{"event_id":"C06","time":"2026-09-12T13:09:00Z","tenant":"demo-tenant-alpha","actor":"demo-viewer","operation":"admin_operation","resource":"demo-control-service","value":"config_update","result":"success"}
+{"event_id":"C08","time":"2026-09-12T14:00:00Z","tenant":"demo-tenant-alpha","actor":"demo-storage-owner","operation":"storage_access","resource":"demo-container-one","value":"public","result":"success"}
+{"event_id":"C09","time":"2026-09-12T14:01:00Z","tenant":"demo-tenant-alpha","actor":"demo-storage-owner","operation":"storage_access","resource":"demo-container-two","value":"public","result":"success"}
+{"event_id":"C10","time":"2026-09-12T14:03:00Z","tenant":"demo-tenant-alpha","actor":"demo-storage-owner","operation":"storage_access","resource":"demo-container-two","value":"private","result":"success"}
+{"event_id":"C11","time":"2026-09-12T15:00:00Z","tenant":"demo-tenant-alpha","actor":"demo-observability-owner","operation":"audit_state","resource":"demo-service-one","value":"disabled","result":"success"}
+{"event_id":"C12","time":"2026-09-12T15:01:00Z","tenant":"demo-tenant-alpha","actor":"demo-observability-owner","operation":"audit_state","resource":"demo-service-two","value":"disabled","result":"success"}
+{"event_id":"C13","time":"2026-09-12T15:03:00Z","tenant":"demo-tenant-alpha","actor":"demo-observability-owner","operation":"audit_state","resource":"demo-service-two","value":"enabled","result":"success"}

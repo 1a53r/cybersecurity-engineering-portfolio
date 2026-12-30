@@ -1,0 +1,6 @@
+{"event_id":"I04","time":"2026-09-12T13:12:00Z","tenant":"demo-tenant-alpha","operator":"demo-iam-admin","subject":"demo-admin-two","action":"revoke_role","role":"admin","result":"success"}
+{"event_id":"I01","time":"2026-09-12T09:00:00-04:00","tenant":"demo-tenant-alpha","operator":"demo-iam-admin","subject":"demo-admin-one","action":"grant_role","role":"admin","result":"success"}
+{"event_id":"I02","time":"2026-09-12T13:08:00Z","tenant":"demo-tenant-alpha","operator":"demo-iam-admin","subject":"demo-viewer","action":"grant_role","role":"viewer","result":"success"}
+{"event_id":"I03","time":"2026-09-12T13:10:00Z","tenant":"demo-tenant-alpha","operator":"demo-iam-admin","subject":"demo-admin-two","action":"grant_role","role":"admin","result":"success"}
+{"event_id":"I05","time":"2026-09-12T13:15:00Z","tenant":"demo-tenant-alpha","operator":"demo-iam-admin","subject":"demo-admin-three","action":"grant_role","role":"admin","result":"denied"}
+{"event_id":"I01","time":"2026-09-12T09:00:00-04:00","tenant":"demo-tenant-alpha","operator":"demo-iam-admin","subject":"demo-admin-one","action":"grant_role","role":"admin","result":"success"}
