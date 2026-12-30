@@ -1,0 +1,24 @@
+DEMO-DFIR-001 | integrity verified: 3 artifacts | 11 observations
+2026-10-14T13:00:00Z | E-001 | demo-ws-014 | process_start: approved fictitious office editor started under demo user
+  Provenance: endpoint.jsonl:2; original time 2026-10-14T09:00:00-04:00
+2026-10-14T13:00:00Z | E-005 | demo-ws-015 | file_scan: scheduled scan completed with no scan findings reported
+  Provenance: endpoint.jsonl:5; original time 2026-10-14T14:00:00+01:00
+2026-10-14T13:05:00Z | I-001 | demo-ws-014 | authentication failure; account=demo.employee; MFA=not_requested
+  Provenance: identity.jsonl:2; original time 2026-10-14T13:05:00Z
+2026-10-14T13:18:00Z | I-002 | demo-ws-014 | authentication success; account=demo.employee; MFA=passed
+  Provenance: identity.jsonl:1; original time 2026-10-14T13:18:00Z
+2026-10-14T13:19:00Z | N-001 | demo-ws-014 | flow allow; destination=192.0.2.10; protocol=dns; payload unavailable
+  Provenance: network.csv:3; original time 2026-10-14T13:19:00Z
+2026-10-14T13:20:00Z | E-002 | demo-ws-014 | process_start: unclassified fictitious utility started; signer metadata absent
+  Provenance: endpoint.jsonl:4; original time 2026-10-14T09:20:00-04:00
+2026-10-14T13:20:30Z | E-003 | demo-ws-014 | sensor_alert: unknown software provenance; analyst review recommended
+  Provenance: endpoint.jsonl:3; original time 2026-10-14T09:20:30-04:00
+2026-10-14T13:22:00Z | N-002 | demo-ws-014 | flow allow; destination=198.51.100.24; protocol=https; payload unavailable
+  Provenance: network.csv:2; original time 2026-10-14T13:22:00Z
+2026-10-14T13:22:10Z | N-003 | demo-ws-015 | flow deny; destination=203.0.113.30; protocol=https; payload unavailable
+  Provenance: network.csv:4; original time 2026-10-14T13:22:10Z
+2026-10-14T13:24:00Z | E-004 | demo-ws-014 | sensor_health: sensor reports healthy
+  Provenance: endpoint.jsonl:1; original time 2026-10-14T09:24:00-04:00
+2026-10-14T13:24:00Z | I-003 | demo-ws-015 | authentication success; account=demo.operator; MFA=passed
+  Provenance: identity.jsonl:3; original time 2026-10-14T13:24:00Z
+No automated attribution, compromise determination, or response action performed.

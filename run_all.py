@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the three portfolio labs and their unittest suites locally."""
+"""Run the six portfolio labs and their unittest suites locally."""
 from __future__ import annotations
 
 import argparse
@@ -10,6 +10,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 # Separate processes prevent identically named test modules from sharing state.
 LABS = [
+    ("soc-mssp-dashboard", ["dashboard.py"], ["-m", "unittest", "discover", "-v"]),
+    ("dfir-endpoint-investigation", ["timeline.py"], ["-m", "unittest", "discover", "-v"]),
+    ("ot-ics-architecture", ["audit.py"], ["-m", "unittest", "discover", "-v"]),
     ("detection-engineering", ["detect.py"], ["-m", "unittest", "discover", "-s", "tests", "-v"]),
     ("zero-trust", ["policy.py"], ["-m", "unittest", "discover", "-v"]),
     ("ai-security", ["triage.py", "triage", "fixtures/endpoint.json"], ["-m", "unittest", "-v"]),

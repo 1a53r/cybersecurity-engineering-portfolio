@@ -1,0 +1,150 @@
+{
+  "as_of": "2026-12-01",
+  "expired_rule_ids": [
+    "C-04"
+  ],
+  "flow_results": [
+    {
+      "destination": "dmz-data-relay",
+      "flow_id": "F-001",
+      "reason": "APPROVED_CONDUIT_AT_OBSERVATION",
+      "rule_id": "C-01",
+      "service": "approved-telemetry-export",
+      "source": "supervisory-historian",
+      "status": "MATCH"
+    },
+    {
+      "destination": "dmz-data-relay",
+      "flow_id": "F-002",
+      "reason": "APPROVED_CONDUIT_AT_OBSERVATION",
+      "rule_id": "C-02",
+      "service": "approved-report-retrieval",
+      "source": "business-reporting",
+      "status": "MATCH"
+    },
+    {
+      "destination": "supervisory-historian",
+      "flow_id": "F-003",
+      "reason": "APPROVED_CONDUIT_AT_OBSERVATION",
+      "rule_id": "C-03",
+      "service": "approved-sensor-summary",
+      "source": "cell-sensor-gateway",
+      "status": "MATCH"
+    },
+    {
+      "destination": "engineering-station",
+      "flow_id": "F-004",
+      "reason": "APPROVED_CONDUIT_AT_OBSERVATION",
+      "rule_id": "C-04",
+      "service": "approved-maintenance-session",
+      "source": "maintenance-broker",
+      "status": "MATCH"
+    },
+    {
+      "destination": "engineering-station",
+      "flow_id": "F-005",
+      "reason": "OUTSIDE_APPROVED_WINDOW",
+      "rule_id": "C-04",
+      "service": "approved-maintenance-session",
+      "source": "maintenance-broker",
+      "status": "REVIEW"
+    },
+    {
+      "destination": "cell-controller",
+      "flow_id": "F-006",
+      "reason": "NOT_IN_APPROVED_CONDUIT_LIST",
+      "service": "unclassified-traffic",
+      "source": "business-reporting",
+      "status": "REVIEW"
+    },
+    {
+      "destination": "supervisory-historian",
+      "flow_id": "F-007",
+      "reason": "NOT_IN_APPROVED_CONDUIT_LIST",
+      "service": "approved-telemetry-export",
+      "source": "dmz-data-relay",
+      "status": "REVIEW"
+    },
+    {
+      "destination": "protective-system",
+      "flow_id": "F-008",
+      "reason": "ISOLATION_CONFLICT",
+      "service": "unclassified-traffic",
+      "source": "engineering-station",
+      "status": "REVIEW"
+    },
+    {
+      "destination": "dmz-data-relay",
+      "flow_id": "F-009",
+      "reason": "UNKNOWN_ASSET",
+      "service": "unclassified-traffic",
+      "source": "unregistered-device",
+      "status": "REVIEW"
+    },
+    {
+      "destination": "cell-controller",
+      "flow_id": "F-010",
+      "reason": "SAME_ZONE_REQUIRES_SEPARATE_REVIEW",
+      "service": "cell-local-observation",
+      "source": "cell-sensor-gateway",
+      "status": "OUT_OF_SCOPE"
+    },
+    {
+      "destination": "dmz-data-relay",
+      "flow_id": "F-011",
+      "reason": "NOT_IN_APPROVED_CONDUIT_LIST",
+      "service": "unclassified-traffic",
+      "source": "supervisory-historian",
+      "status": "REVIEW"
+    }
+  ],
+  "interpretation": "MATCH means the synthetic record agrees with the documented tuple and window, not authorization, actual enforcement, or safety certification. REVIEW requires owner validation; never make automatic changes to OT.",
+  "inventory_gaps": [
+    {
+      "asset_id": "cell-controller",
+      "criticality": "high",
+      "finding": "OWNER_UNASSIGNED",
+      "zone": "production-cell"
+    },
+    {
+      "asset_id": "cell-controller",
+      "criticality": "high",
+      "finding": "INVENTORY_UNVERIFIED",
+      "zone": "production-cell"
+    },
+    {
+      "asset_id": "cell-controller",
+      "criticality": "high",
+      "finding": "BACKUP_EVIDENCE_MISSING_OR_STALE",
+      "zone": "production-cell"
+    },
+    {
+      "asset_id": "cell-controller",
+      "criticality": "high",
+      "finding": "VISIBILITY_NOT_ASSESSED",
+      "zone": "production-cell"
+    },
+    {
+      "asset_id": "cell-controller",
+      "criticality": "high",
+      "finding": "ASSET_REVIEW_MISSING_OR_STALE",
+      "zone": "production-cell"
+    },
+    {
+      "asset_id": "supervisory-historian",
+      "criticality": "high",
+      "finding": "BACKUP_EVIDENCE_MISSING_OR_STALE",
+      "zone": "supervisory"
+    }
+  ],
+  "scenario": "Fictional packaging facility \u2014 synthetic records",
+  "summary": {
+    "assets": 8,
+    "expired_rules": 1,
+    "inventory_gaps": 6,
+    "matched": 4,
+    "needs_review": 6,
+    "observations": 11,
+    "out_of_scope": 1
+  }
+}

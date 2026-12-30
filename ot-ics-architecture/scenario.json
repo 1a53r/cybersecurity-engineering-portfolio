@@ -1,0 +1,34 @@
+{
+  "scenario": "Fictional packaging facility — synthetic records",
+  "as_of": "2026-12-01",
+  "zones": ["enterprise", "industrial-dmz", "supervisory", "production-cell", "protection-island"],
+  "assets": [
+    {"id": "business-reporting", "zone": "enterprise", "owner": "Business systems", "criticality": "medium", "inventory_revision": "verified", "backup_required": false, "backup_verified_on": null, "visibility": "boundary-logs", "reviewed_on": "2026-11-25"},
+    {"id": "dmz-data-relay", "zone": "industrial-dmz", "owner": "OT network owner", "criticality": "high", "inventory_revision": "verified", "backup_required": true, "backup_verified_on": "2026-09-20", "visibility": "boundary-logs", "reviewed_on": "2026-11-25"},
+    {"id": "maintenance-broker", "zone": "industrial-dmz", "owner": "OT network owner", "criticality": "high", "inventory_revision": "verified", "backup_required": true, "backup_verified_on": "2026-09-20", "visibility": "boundary-logs", "reviewed_on": "2026-11-25"},
+    {"id": "supervisory-historian", "zone": "supervisory", "owner": "Operations engineering", "criticality": "high", "inventory_revision": "verified", "backup_required": true, "backup_verified_on": "2026-04-01", "visibility": "passive-observation", "reviewed_on": "2026-11-25"},
+    {"id": "engineering-station", "zone": "supervisory", "owner": "Operations engineering", "criticality": "high", "inventory_revision": "verified", "backup_required": true, "backup_verified_on": "2026-09-22", "visibility": "passive-observation", "reviewed_on": "2026-11-15"},
+    {"id": "cell-controller", "zone": "production-cell", "owner": null, "criticality": "high", "inventory_revision": "unverified", "backup_required": true, "backup_verified_on": null, "visibility": "not-assessed", "reviewed_on": null},
+    {"id": "cell-sensor-gateway", "zone": "production-cell", "owner": "Cell engineering", "criticality": "medium", "inventory_revision": "verified", "backup_required": false, "backup_verified_on": null, "visibility": "passive-observation", "reviewed_on": "2026-11-12"},
+    {"id": "protective-system", "zone": "protection-island", "owner": "Safety authority", "criticality": "high", "inventory_revision": "verified", "backup_required": true, "backup_verified_on": "2026-10-20", "visibility": "offline-record-review", "reviewed_on": "2026-10-15"}
+  ],
+  "rules": [
+    {"id": "C-01", "source": "supervisory-historian", "destination": "dmz-data-relay", "service": "approved-telemetry-export", "owner": "Operations engineering", "justification": "Read-only summarized production information", "ticket": "DESIGN-001", "valid_from": "2026-01-01", "valid_until": null},
+    {"id": "C-02", "source": "business-reporting", "destination": "dmz-data-relay", "service": "approved-report-retrieval", "owner": "Business systems", "justification": "Business reads sanitized DMZ data only", "ticket": "DESIGN-002", "valid_from": "2026-01-01", "valid_until": null},
+    {"id": "C-03", "source": "cell-sensor-gateway", "destination": "supervisory-historian", "service": "approved-sensor-summary", "owner": "Cell engineering", "justification": "Telemetry summary without remote control", "ticket": "DESIGN-003", "valid_from": "2026-01-01", "valid_until": null},
+    {"id": "C-04", "source": "maintenance-broker", "destination": "engineering-station", "service": "approved-maintenance-session", "owner": "Operations engineering", "justification": "Observed session during approved maintenance window", "ticket": "CHANGE-004", "valid_from": "2026-11-20", "valid_until": "2026-11-24"}
+  ],
+  "flows": [
+    {"id":"F-001","observed_on":"2026-11-25","source":"supervisory-historian","destination":"dmz-data-relay","service":"approved-telemetry-export"},
+    {"id":"F-002","observed_on":"2026-11-25","source":"business-reporting","destination":"dmz-data-relay","service":"approved-report-retrieval"},
+    {"id":"F-003","observed_on":"2026-11-25","source":"cell-sensor-gateway","destination":"supervisory-historian","service":"approved-sensor-summary"},
+    {"id":"F-004","observed_on":"2026-11-22","source":"maintenance-broker","destination":"engineering-station","service":"approved-maintenance-session"},
+    {"id":"F-005","observed_on":"2026-11-29","source":"maintenance-broker","destination":"engineering-station","service":"approved-maintenance-session"},
+    {"id":"F-006","observed_on":"2026-11-26","source":"business-reporting","destination":"cell-controller","service":"unclassified-traffic"},
+    {"id":"F-007","observed_on":"2026-11-26","source":"dmz-data-relay","destination":"supervisory-historian","service":"approved-telemetry-export"},
+    {"id":"F-008","observed_on":"2026-11-27","source":"engineering-station","destination":"protective-system","service":"unclassified-traffic"},
+    {"id":"F-009","observed_on":"2026-11-27","source":"unregistered-device","destination":"dmz-data-relay","service":"unclassified-traffic"},
+    {"id":"F-010","observed_on":"2026-11-28","source":"cell-sensor-gateway","destination":"cell-controller","service":"cell-local-observation"},
+    {"id":"F-011","observed_on":"2026-11-28","source":"supervisory-historian","destination":"dmz-data-relay","service":"unclassified-traffic"}
+  ]
+}

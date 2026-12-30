@@ -1,0 +1,3 @@
+{"event_id":"I-002","timestamp":"2026-10-14T13:18:00Z","endpoint":"demo-ws-014","account":"demo.employee","outcome":"success","mfa":"passed"}
+{"event_id":"I-001","timestamp":"2026-10-14T13:05:00Z","endpoint":"demo-ws-014","account":"demo.employee","outcome":"failure","mfa":"not_requested"}
+{"event_id":"I-003","timestamp":"2026-10-14T13:24:00Z","endpoint":"demo-ws-015","account":"demo.operator","outcome":"success","mfa":"passed"}

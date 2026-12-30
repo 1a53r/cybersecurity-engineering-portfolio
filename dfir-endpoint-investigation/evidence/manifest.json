@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "endpoint.jsonl": {
+      "sha256": "68575bcae8ab26e56c0b9e6a2a806de5e78069cd27fa3b262e60883c72ba5b83",
+      "size_bytes": 882
+    },
+    "identity.jsonl": {
+      "sha256": "d7754e0134d1ab7c84d03ab6f0696d83860c60d2cdf0e846b1c976dd40a86649",
+      "size_bytes": 433
+    },
+    "network.csv": {
+      "sha256": "abeb0cad7889d8296c1bcae789261f482478c100658d8fe0678967c19f8d6797",
+      "size_bytes": 247
+    }
+  },
+  "case_id": "DEMO-DFIR-001"
+}

@@ -1,0 +1,5 @@
+{"event_id":"E-004","timestamp":"2026-10-14T09:24:00-04:00","endpoint":"demo-ws-014","event_type":"sensor_health","detail":"sensor reports healthy"}
+{"event_id":"E-001","timestamp":"2026-10-14T09:00:00-04:00","endpoint":"demo-ws-014","event_type":"process_start","detail":"approved fictitious office editor started under demo user"}
+{"event_id":"E-003","timestamp":"2026-10-14T09:20:30-04:00","endpoint":"demo-ws-014","event_type":"sensor_alert","detail":"unknown software provenance; analyst review recommended"}
+{"event_id":"E-002","timestamp":"2026-10-14T09:20:00-04:00","endpoint":"demo-ws-014","event_type":"process_start","detail":"unclassified fictitious utility started; signer metadata absent"}
+{"event_id":"E-005","timestamp":"2026-10-14T14:00:00+01:00","endpoint":"demo-ws-015","event_type":"file_scan","detail":"scheduled scan completed with no scan findings reported"}

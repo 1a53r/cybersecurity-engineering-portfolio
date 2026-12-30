@@ -1,0 +1,413 @@
+{
+  "as_of": "2026-04-15T12:00:00Z",
+  "coverage": [
+    {
+      "objective": "Endpoint behavior",
+      "provider": "A",
+      "status": "validated"
+    },
+    {
+      "objective": "Identity anomaly",
+      "provider": "A",
+      "status": "validated"
+    },
+    {
+      "objective": "Cloud control change",
+      "provider": "A",
+      "status": "validated"
+    },
+    {
+      "objective": "Network activity",
+      "provider": "A",
+      "status": "validated"
+    },
+    {
+      "objective": "Data protection",
+      "provider": "A",
+      "status": "telemetry_only"
+    },
+    {
+      "objective": "Privileged access",
+      "provider": "A",
+      "status": "planned"
+    },
+    {
+      "objective": "Endpoint behavior",
+      "provider": "B",
+      "status": "validated"
+    },
+    {
+      "objective": "Identity anomaly",
+      "provider": "B",
+      "status": "validated"
+    },
+    {
+      "objective": "Cloud control change",
+      "provider": "B",
+      "status": "telemetry_only"
+    },
+    {
+      "objective": "Network activity",
+      "provider": "B",
+      "status": "validated"
+    },
+    {
+      "objective": "Data protection",
+      "provider": "B",
+      "status": "planned"
+    },
+    {
+      "objective": "Privileged access",
+      "provider": "B",
+      "status": "telemetry_only"
+    }
+  ],
+  "incidents": [
+    {
+      "ack_at": "2026-04-08T15:08:00Z",
+      "case_id": "LAB-001",
+      "closed_at": "2026-04-08T17:30:00Z",
+      "contain_at": "2026-04-08T16:14:00Z",
+      "detected_at": "2026-04-08T14:53:00Z",
+      "opened_at": "2026-04-08T15:00:00Z",
+      "provider": "A",
+      "severity": "P1",
+      "signal_at": "2026-04-08T14:32:00Z",
+      "status": "closed",
+      "use_case": "Endpoint behavior"
+    },
+    {
+      "ack_at": "2026-04-09T04:50:00Z",
+      "case_id": "LAB-002",
+      "closed_at": "2026-04-09T15:10:00Z",
+      "contain_at": "2026-04-09T08:00:00Z",
+      "detected_at": "2026-04-09T04:10:00Z",
+      "opened_at": "2026-04-09T04:20:00Z",
+      "provider": "A",
+      "severity": "P2",
+      "signal_at": "2026-04-09T03:20:00Z",
+      "status": "closed",
+      "use_case": "Identity anomaly"
+    },
+    {
+      "ack_at": "2026-04-09T12:41:00Z",
+      "case_id": "LAB-003",
+      "closed_at": "2026-04-09T19:40:00Z",
+      "contain_at": "2026-04-09T14:35:00Z",
+      "detected_at": "2026-04-09T12:05:00Z",
+      "opened_at": "2026-04-09T12:20:00Z",
+      "provider": "B",
+      "severity": "P1",
+      "signal_at": "2026-04-09T11:40:00Z",
+      "status": "closed",
+      "use_case": "Endpoint behavior"
+    },
+    {
+      "ack_at": "2026-04-09T18:20:00Z",
+      "case_id": "LAB-004",
+      "closed_at": "2026-04-11T03:40:00Z",
+      "contain_at": "2026-04-10T09:20:00Z",
+      "detected_at": "2026-04-09T16:10:00Z",
+      "opened_at": "2026-04-09T16:40:00Z",
+      "provider": "B",
+      "severity": "P3",
+      "signal_at": "2026-04-09T14:50:00Z",
+      "status": "closed",
+      "use_case": "Network activity"
+    },
+    {
+      "ack_at": "2026-04-10T01:20:00Z",
+      "case_id": "LAB-005",
+      "closed_at": "2026-04-10T11:20:00Z",
+      "contain_at": "2026-04-10T08:20:00Z",
+      "detected_at": "2026-04-10T00:14:00Z",
+      "opened_at": "2026-04-10T00:20:00Z",
+      "provider": "A",
+      "severity": "P2",
+      "signal_at": "2026-04-10T00:02:00Z",
+      "status": "closed",
+      "use_case": "Cloud control change"
+    },
+    {
+      "ack_at": "2026-04-10T10:05:00Z",
+      "case_id": "LAB-006",
+      "closed_at": "2026-04-10T19:40:00Z",
+      "contain_at": "2026-04-10T17:00:00Z",
+      "detected_at": "2026-04-10T08:15:00Z",
+      "opened_at": "2026-04-10T08:30:00Z",
+      "provider": "B",
+      "severity": "P2",
+      "signal_at": "2026-04-10T07:10:00Z",
+      "status": "closed",
+      "use_case": "Identity anomaly"
+    },
+    {
+      "ack_at": "2026-04-10T14:35:00Z",
+      "case_id": "LAB-007",
+      "closed_at": "2026-04-10T22:50:00Z",
+      "contain_at": "2026-04-10T18:40:00Z",
+      "detected_at": "2026-04-10T13:10:00Z",
+      "opened_at": "2026-04-10T13:40:00Z",
+      "provider": "A",
+      "severity": "P3",
+      "signal_at": "2026-04-10T10:20:00Z",
+      "status": "closed",
+      "use_case": "Network activity"
+    },
+    {
+      "ack_at": "2026-04-10T23:05:00Z",
+      "case_id": "LAB-008",
+      "closed_at": "2026-04-11T02:50:00Z",
+      "contain_at": "2026-04-11T00:50:00Z",
+      "detected_at": "2026-04-10T22:46:00Z",
+      "opened_at": "2026-04-10T22:50:00Z",
+      "provider": "A",
+      "severity": "P1",
+      "signal_at": "2026-04-10T22:10:00Z",
+      "status": "closed",
+      "use_case": "Endpoint behavior"
+    },
+    {
+      "ack_at": "2026-04-11T12:00:00Z",
+      "case_id": "LAB-009",
+      "closed_at": "2026-04-13T05:50:00Z",
+      "contain_at": "2026-04-12T08:01:00Z",
+      "detected_at": "2026-04-11T07:40:00Z",
+      "opened_at": "2026-04-11T08:00:00Z",
+      "provider": "B",
+      "severity": "P3",
+      "signal_at": "2026-04-11T06:10:00Z",
+      "status": "closed",
+      "use_case": "Data protection"
+    },
+    {
+      "ack_at": null,
+      "case_id": "LAB-010",
+      "closed_at": "2026-04-12T04:20:00Z",
+      "contain_at": "2026-04-12T01:25:00Z",
+      "detected_at": "2026-04-11T20:45:00Z",
+      "opened_at": "2026-04-11T21:00:00Z",
+      "provider": "B",
+      "severity": "P2",
+      "signal_at": "2026-04-11T20:10:00Z",
+      "status": "closed",
+      "use_case": "Cloud control change"
+    },
+    {
+      "ack_at": "2026-04-12T06:48:00Z",
+      "case_id": "LAB-011",
+      "closed_at": "2026-04-12T11:30:00Z",
+      "contain_at": null,
+      "detected_at": "2026-04-12T06:20:00Z",
+      "opened_at": "2026-04-12T06:30:00Z",
+      "provider": "A",
+      "severity": "P2",
+      "signal_at": "2026-04-12T05:45:00Z",
+      "status": "closed",
+      "use_case": "Identity anomaly"
+    },
+    {
+      "ack_at": "2026-04-12T13:14:00Z",
+      "case_id": "LAB-012",
+      "closed_at": "2026-04-12T18:30:00Z",
+      "contain_at": "2026-04-12T14:03:00Z",
+      "detected_at": "2026-04-12T12:45:00Z",
+      "opened_at": "2026-04-12T13:00:00Z",
+      "provider": "B",
+      "severity": "P1",
+      "signal_at": "2026-04-12T12:15:00Z",
+      "status": "closed",
+      "use_case": "Endpoint behavior"
+    },
+    {
+      "ack_at": "2026-04-12T21:30:00Z",
+      "case_id": "LAB-013",
+      "closed_at": "2026-04-14T01:10:00Z",
+      "contain_at": "2026-04-13T14:20:00Z",
+      "detected_at": "2026-04-12T17:40:00Z",
+      "opened_at": "2026-04-12T18:00:00Z",
+      "provider": "A",
+      "severity": "P3",
+      "signal_at": "2026-04-12T16:45:00Z",
+      "status": "closed",
+      "use_case": "Data protection"
+    },
+    {
+      "ack_at": "2026-04-13T14:00:00Z",
+      "case_id": "LAB-014",
+      "closed_at": "2026-04-13T23:50:00Z",
+      "contain_at": "2026-04-13T20:22:00Z",
+      "detected_at": null,
+      "opened_at": "2026-04-13T13:20:00Z",
+      "provider": "B",
+      "severity": "P2",
+      "signal_at": null,
+      "status": "closed",
+      "use_case": "Network activity"
+    },
+    {
+      "ack_at": "2026-04-13T16:46:00Z",
+      "case_id": "LAB-015",
+      "closed_at": "2026-04-13T21:40:00Z",
+      "contain_at": "2026-04-13T17:40:00Z",
+      "detected_at": "2026-04-13T16:30:00Z",
+      "opened_at": "2026-04-13T16:40:00Z",
+      "provider": "A",
+      "severity": "P1",
+      "signal_at": "2026-04-13T15:57:00Z",
+      "status": "closed",
+      "use_case": "Endpoint behavior"
+    },
+    {
+      "ack_at": "2026-04-14T14:00:00Z",
+      "case_id": "LAB-016",
+      "closed_at": null,
+      "contain_at": null,
+      "detected_at": "2026-04-14T09:00:00Z",
+      "opened_at": "2026-04-14T09:20:00Z",
+      "provider": "B",
+      "severity": "P3",
+      "signal_at": "2026-04-14T07:20:00Z",
+      "status": "acknowledged",
+      "use_case": "Network activity"
+    },
+    {
+      "ack_at": "2026-04-15T00:20:00Z",
+      "case_id": "LAB-017",
+      "closed_at": null,
+      "contain_at": null,
+      "detected_at": "2026-04-14T23:35:00Z",
+      "opened_at": "2026-04-14T23:45:00Z",
+      "provider": "A",
+      "severity": "P2",
+      "signal_at": "2026-04-14T23:08:00Z",
+      "status": "acknowledged",
+      "use_case": "Cloud control change"
+    },
+    {
+      "ack_at": null,
+      "case_id": "LAB-018",
+      "closed_at": null,
+      "contain_at": null,
+      "detected_at": "2026-04-15T07:53:00Z",
+      "opened_at": "2026-04-15T08:00:00Z",
+      "provider": "B",
+      "severity": "P1",
+      "signal_at": "2026-04-15T07:30:00Z",
+      "status": "new",
+      "use_case": "Endpoint behavior"
+    },
+    {
+      "ack_at": "2026-04-15T10:52:00Z",
+      "case_id": "LAB-019",
+      "closed_at": null,
+      "contain_at": "2026-04-15T11:50:00Z",
+      "detected_at": "2026-04-15T10:33:00Z",
+      "opened_at": "2026-04-15T10:40:00Z",
+      "provider": "A",
+      "severity": "P1",
+      "signal_at": "2026-04-15T10:16:00Z",
+      "status": "contained",
+      "use_case": "Identity anomaly"
+    },
+    {
+      "ack_at": "2026-04-15T11:24:00Z",
+      "case_id": "LAB-020",
+      "closed_at": null,
+      "contain_at": null,
+      "detected_at": "2026-04-15T10:57:00Z",
+      "opened_at": "2026-04-15T11:02:00Z",
+      "provider": "B",
+      "severity": "P2",
+      "signal_at": "2026-04-15T10:29:00Z",
+      "status": "acknowledged",
+      "use_case": "Identity anomaly"
+    },
+    {
+      "ack_at": null,
+      "case_id": "LAB-021",
+      "closed_at": null,
+      "contain_at": null,
+      "detected_at": "2026-04-15T09:42:00Z",
+      "opened_at": "2026-04-15T09:50:00Z",
+      "provider": "A",
+      "severity": "P3",
+      "signal_at": "2026-04-15T09:14:00Z",
+      "status": "new",
+      "use_case": "Data protection"
+    },
+    {
+      "ack_at": "2026-04-15T09:44:00Z",
+      "case_id": "LAB-022",
+      "closed_at": null,
+      "contain_at": "2026-04-15T11:35:00Z",
+      "detected_at": "2026-04-15T08:52:00Z",
+      "opened_at": "2026-04-15T09:00:00Z",
+      "provider": "A",
+      "severity": "P2",
+      "signal_at": "2026-04-15T08:24:00Z",
+      "status": "contained",
+      "use_case": "Cloud control change"
+    },
+    {
+      "ack_at": null,
+      "case_id": "LAB-023",
+      "closed_at": null,
+      "contain_at": null,
+      "detected_at": "2026-04-15T11:47:00Z",
+      "opened_at": "2026-04-15T11:50:00Z",
+      "provider": "B",
+      "severity": "P1",
+      "signal_at": "2026-04-15T11:26:00Z",
+      "status": "new",
+      "use_case": "Endpoint behavior"
+    },
+    {
+      "ack_at": "2026-04-14T12:16:00Z",
+      "case_id": "LAB-024",
+      "closed_at": null,
+      "contain_at": null,
+      "detected_at": "2026-04-14T11:42:00Z",
+      "opened_at": "2026-04-14T12:00:00Z",
+      "provider": "B",
+      "severity": "P2",
+      "signal_at": "2026-04-14T10:20:00Z",
+      "status": "acknowledged",
+      "use_case": "Cloud control change"
+    }
+  ],
+  "objectives": [
+    "Endpoint behavior",
+    "Identity anomaly",
+    "Cloud control change",
+    "Network activity",
+    "Data protection",
+    "Privileged access"
+  ],
+  "providers": [
+    {
+      "id": "A",
+      "name": "Provider A"
+    },
+    {
+      "id": "B",
+      "name": "Provider B"
+    }
+  ],
+  "schema_version": 1,
+  "targets": {
+    "P1": {
+      "ack_min": 15,
+      "contain_min": 120
+    },
+    "P2": {
+      "ack_min": 60,
+      "contain_min": 480
+    },
+    "P3": {
+      "ack_min": 240,
+      "contain_min": 1440
+    }
+  },
+  "window_start": "2026-04-08T12:00:00Z"
+}

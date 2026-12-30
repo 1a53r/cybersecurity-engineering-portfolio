@@ -1,0 +1,4 @@
+event_id,timestamp,endpoint,destination_ip,action,protocol
+N-002,2026-10-14T13:22:00Z,demo-ws-014,198.51.100.24,allow,https
+N-001,2026-10-14T13:19:00Z,demo-ws-014,192.0.2.10,allow,dns
+N-003,2026-10-14T13:22:10Z,demo-ws-015,203.0.113.30,deny,https
