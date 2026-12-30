@@ -77,7 +77,7 @@ The runner launches each lab in its own directory and runs its tests. Use `pytho
 
 ### Faith and stewardship
 
-My faith in Yahuah and the teachings of Yahusha shape how I approach technology and leadership. I see protecting entrusted resources, telling the truth about results, exercising sound judgment, and serving others as responsibilities of stewardship (Luke 16:10; Proverbs 11:3; Colossians 3:23).
+My faith in the Father and the teachings of His Son shape how I approach technology and leadership. I see protecting entrusted resources, telling the truth about results, exercising sound judgment, and serving others as responsibilities of stewardship (Luke 16:10; Proverbs 11:3; Colossians 3:23).
 
 In practice, that means building with least privilege, respecting privacy, verifying before claiming success, and keeping people accountable for consequential decisions. These are personal convictions; the technical work is intended to be useful to everyone.
 
