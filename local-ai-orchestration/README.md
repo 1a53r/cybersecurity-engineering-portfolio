@@ -16,7 +16,7 @@ The goal was to coordinate a locally hosted language model with specialist cloud
 
 ## Stewardship and governance
 
-This personal initiative was grounded in my faith in Yahuah and the teachings of Yahusha. Its operating principle is that technology should serve people, not rule them. Human decision authority, honest reporting, protection of entrusted information and clear separation between personal and employer resources are practical expressions of that principle. See Luke 16:10 and Proverbs 4:7.
+This personal initiative was grounded in my faith in the Father and the teachings of His Son. Its operating principle is that technology should serve people, not rule them. Human decision authority, honest reporting, protection of entrusted information and clear separation between personal and employer resources are practical expressions of that principle. See Luke 16:10 and Proverbs 4:7.
 
 ## Architecture (conceptual, sanitized)
 
