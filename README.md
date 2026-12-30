@@ -8,6 +8,12 @@ A collection of practical, offline labs exploring the overlap between hands-on s
 
 > **Scope:** These nine runnable labs are AI-assisted demonstrations using synthetic data. They do not connect to real security platforms, execute enforcement actions, or claim production outcomes. The local AI orchestration case study is a separate, sanitized account of a personal lab. No employer information or private configuration is included.
 
+## Engineering journey & evidence
+
+I began pursuing cybersecurity in 2016, including customer-facing Mirai botnet response with a SWAT team. Over the following years, I developed my approach to engineering, investigation, security operations and decision-making. This portfolio makes those principles reviewable through AI-assisted synthetic labs and documented private-project retrospectives.
+
+**[Read my engineering journey and evidence](ENGINEERING_JOURNEY.md)** — dated milestones, selected design decisions and tradeoffs, reproducible test and CI results, and honest open work. Public publication dates are kept distinct from my career history and the origins of individual private projects.
+
 ## Private-to-public migration
 
 My engineering work started in private repositories and personal lab environments before being curated for public review. This portfolio is a sanitized public collection: selected documentation and design patterns were migrated, and runnable examples were independently (re)created with synthetic fixtures where directly publishing private material was not appropriate. Public release dates mark publication, not necessarily when the underlying work began. The private repositories, original operational configuration, logs, secrets, credentials and employer material remain outside this public collection.
