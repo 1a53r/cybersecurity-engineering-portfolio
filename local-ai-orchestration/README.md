@@ -14,6 +14,10 @@ The goal was to coordinate a locally hosted language model with specialist cloud
 - **Human authority:** consequential changes, external communication, expanded permissions and release decisions required explicit operator approval. The agents were advisory by default.
 - **Continuity:** project state, change records, infrastructure inventory and recovery documentation were maintained separately from model conversation history.
 
+## Stewardship and governance
+
+This personal initiative was grounded in my faith in Yahuah and the teachings of Yahusha. Its operating principle is that technology should serve people, not rule them. Human decision authority, honest reporting, protection of entrusted information and clear separation between personal and employer resources are practical expressions of that principle. See Luke 16:10 and Proverbs 4:7.
+
 ## Architecture (conceptual, sanitized)
 
 ```mermaid
